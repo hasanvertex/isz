@@ -1,0 +1,5 @@
+{
+  "name": "ISZ",
+  "description": "A modern, web-based petty cash management application inspired by the 'ISUZU Expense' app. It allows for easy tracking of expenses and payments.",
+  "requestFramePermissions": []
+}
